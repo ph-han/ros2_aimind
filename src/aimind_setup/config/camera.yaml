@@ -1,0 +1,26 @@
+image_width: 640
+image_height: 480
+camera_name: usb_2.0_pc_camera:_pc_camera
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [1261.05122,    0.     ,  317.97215,
+            0.     , 1260.34143,  229.00232,
+            0.     ,    0.     ,    1.     ]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.039567, 0.420143, -0.000121, 0.001895, 0.000000]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1., 0., 0.,
+         0., 1., 0.,
+         0., 0., 1.]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [1259.57532,    0.     ,  318.03826,    0.     ,
+            0.     , 1259.31213,  228.53451,    0.     ,
+            0.     ,    0.     ,    1.     ,    0.     ]
