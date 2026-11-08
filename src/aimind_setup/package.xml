@@ -13,6 +13,7 @@
   <exec_depend>aimind_sensors</exec_depend>
   <exec_depend>sllidar_ros2</exec_depend>
   <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>imu_filter_madgwick</exec_depend>
   <exec_depend>ament_index_python</exec_depend>
 
   <test_depend>ament_lint_auto</test_depend>
