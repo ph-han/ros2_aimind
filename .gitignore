@@ -4,3 +4,4 @@ log/
 .remember/
 src/.vscode/
 __pycache__/
+src/third_party/

@@ -1,3 +1,0 @@
-[submodule "src/third_party/sllidar_ros2"]
-	path = src/third_party/sllidar_ros2
-	url = https://github.com/Slamtec/sllidar_ros2.git
