@@ -22,4 +22,20 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 endif()
 
+add_executable(camera_read_node src/camera_read_node.cpp)
+add_executable(lidar_read_node src/lidar_read_node.cpp)
+ament_target_dependencies(camera_read_node rclcpp sensor_msgs)
+ament_target_dependencies(lidar_read_node rclcpp sensor_msgs)
+add_library(mpu6500 src/mpu6500.cpp)
+target_include_directories(mpu6500 PUBLIC include)
+
+add_executable(imu_test src/imu_test.cpp)
+target_link_libraries(imu_test mpu6500)
+
+add_executable(imu_node src/imu_node.cpp)
+ament_target_dependencies(imu_node rclcpp sensor_msgs)
+target_link_libraries(imu_node mpu6500)
+
+install(TARGETS camera_read_node lidar_read_node imu_test imu_node DESTINATION lib/${PROJECT_NAME})
+
 ament_package()
